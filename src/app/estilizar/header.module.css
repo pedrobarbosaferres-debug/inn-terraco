@@ -1,0 +1,43 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.brand {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.navList {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.navItem {
+}
+
+.navLink {
+  color: #f8f9fb;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.navLink:hover {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+
+.activeLink {
+  background: rgba(255, 255, 255, 0.22);
+}
